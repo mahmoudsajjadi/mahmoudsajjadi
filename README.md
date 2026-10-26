@@ -115,3 +115,25 @@ I actively serve as a technical peer reviewer for leading venues evaluating cutt
 Let's collaborate on scalable machine learning implementations, architectural edge intelligence, or trustworthy clinical data modeling! 
 
 <a href="https://www.linkedin.com/in/mahmoudsajjadi/"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="35" height="30" alt="LinkedIn Profile"></a>
+
+## Publications
+
+<!-- PUBS:START -->
+| Year | Paper | Links |
+|---|---|---|
+| 2026 | **Sustainable Smart Grid Resilience and Renewable Integration Using Multi-Agent Reinforcement Learning** — Sustainability | [DOI](https://doi.org/10.3390/su182010574) · [Code](https://github.com/mahmoudsajjadi/Smart-Grid-Resilience-MARL) |
+| 2026 | **BioSync: Transformer-Based Cross-Modal Fusion for a Multimodal Physiological Digital Biomarker** — arXiv (Cornell University) | [DOI](https://doi.org/10.48550/arxiv.2609.04504) · [Open access](https://arxiv.org/pdf/2609.04504) · [arXiv](https://arxiv.org/abs/2609.04504) |
+| 2026 | **SOLAR: Communication-Efficient Model Adaptation via Subspace-Oriented Latent Adapter Reparametrization** — arXiv (Cornell University) | [DOI](https://doi.org/10.48550/arxiv.2604.08368) · [Open access](https://arxiv.org/pdf/2604.08368) · [arXiv](http://arxiv.org/abs/2604.08368) |
+| 2026 | **Advancing electric vehicle ecosystems: a survey of generative artificial intelligence and distributed machine learning applications** — Global Energy Interconnection | [DOI](https://doi.org/10.1016/j.gloei.2025.10.010) |
+| 2025 | **A Survey on Hallucination in Large Language Models: Definitions, Detection, and Mitigation** — Preprints.org | [DOI](https://doi.org/10.20944/preprints202510.0540.v1) · [Open access](https://www.preprints.org/frontend/manuscript/8c06ebcda2ba4f4c9610dfc0e4a64a3c/download_pub) |
+| 2025 | **A Survey of Large Language Models: Evolution, Architectures, Adaptation, Benchmarking, Applications, Challenges, and Societal Implications** — Electronics | [DOI](https://doi.org/10.3390/electronics14183580) · [Open access](https://www.mdpi.com/2079-9292/14/18/3580/pdf?version=1757425654) |
+| 2025 | **From Generative AI to Innovative AI: An Evolutionary Roadmap** — arXiv (Cornell University) | [DOI](https://doi.org/10.48550/arxiv.2503.11419) · [Open access](https://arxiv.org/pdf/2503.11419) · [arXiv](http://arxiv.org/abs/2503.11419) |
+| 2024 | **Identification and classification of rheumatoid arthritis using artificial intelligence and machine learning** — Elsevier eBooks | [DOI](https://doi.org/10.1016/b978-0-443-32892-3.00007-5) |
+| 2024 | **Speed Up Federated Learning in Heterogeneous Environments: A Dynamic Tiering Approach** — IEEE Internet of Things Journal | [DOI](https://doi.org/10.1109/jiot.2024.3487473) |
+| 2024 | **Examination of AI's Role in Diagnosis, Treatment, and Patient Care** — CRC Press eBooks | [DOI](https://doi.org/10.1201/9781003473435-13) |
+| 2024 | **Communication-Efficient Training Workload Balancing for Decentralized Multi-Agent Learning** — IEEE International Conference on Distributed Computing Systems (ICDCS) | [DOI](https://doi.org/10.1109/icdcs60910.2024.00069) · [Open access](https://arxiv.org/pdf/2405.00839) · [arXiv](http://arxiv.org/abs/2405.00839) |
+| 2024 | **Feature Collusion Attack on PMU Data-driven Event Classification** — IEEE Power & Energy Society Innovative Smart Grid Technologies Conference (ISGT) | [DOI](https://doi.org/10.1109/isgt59692.2024.10454151) |
+| 2024 | **Generative artificial intelligence for distributed learning to enhance smart grid communication** — International Journal of Intelligent Networks | [DOI](https://doi.org/10.1016/j.ijin.2024.05.007) |
+| 2024 | **The Impact of Artificial Intelligence on Healthcare: A Survey of Applications in Diagnosis, Treatment, and Patient Monitoring** — SSRN Electronic Journal | [DOI](https://doi.org/10.2139/ssrn.4956035) · [Open access](http://dx.doi.org/10.2139/ssrn.4956035) |
+| 2023 | **Towards Distributed Learning of PMU Data: A Federated Learning based Event Classification Approach** — IEEE Power Engineering Society General Meeting | [DOI](https://doi.org/10.1109/pesgm52003.2023.10252920) |
+<!-- PUBS:END -->
